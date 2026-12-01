@@ -1,7 +1,11 @@
 <?php
-session_start();
+#dimatikan pada P11
+#session_start();
 
-include("fungsi.php");
+require_once("fungsi.php"); #Penggunaan require_once() memastikan berkas tersebut tersedia dan tidak dimuat berulang kali.
+#P11
+require_once("koneksi.php");
+
 	
 echo "Hola <b>Halo</b> Merhaba";
 echo bersihkan("Wanita <b>Imut</b> dan Cantik");

@@ -103,6 +103,7 @@ switch ($programStudi) {
 		break;
 	default:
 		$fokusProgramStudi = "Belum ditentukan";
+}
 // P9: Larik terindeks untuk menyimpan teknologi web yang dipelajari.
 $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
 ?>
@@ -336,24 +337,6 @@ $nomorSemester++;
             <p><strong><?= tebal(bersihkan($label)) ?>:</strong> <?= $displayValue ?></p>
         <?php endforeach; ?>
 
-<?php
-/*
-$key untuk mendapatkan kunci larik.
-$label untuk mendapatkan nilai larik.
-$key untuk mengakses data formulir pada $_SESSION["form_data"].
-*/
-?>
-<p><strong>Topik yang Diminati:</strong></p>
-<?php if (count($_SESSION["form_data"]["minat"]) > 0): ?>
-<ul>
-<?php foreach ($_SESSION["form_data"]["minat"] as $topik): ?>
-<li><?= bersihkan($topik); ?></li>
-<?php endforeach; ?>
-</ul>
-<?php else: ?>
-<p>Belum ada topik yang dipilih.</p>
-<?php endif; ?>
-<p><strong>Pesan:</strong> <?= nl2br(bersihkan($_SESSION["form_data"]["pesan"])); ?></p>
 </article>
 <?php endif; ?>
 

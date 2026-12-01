@@ -1,1 +1,15 @@
-pertemuan-10/img pertemuan-10/.gitkeep pertemuan-10/fungsi.php pertemuan-10/index.php pertemuan-10/README.md pertemuan-10/script.js pertemuan-10/style.css pertemuan-10/tbl_kontak_2611500030.sql
+<?php
+// Konfigurasi koneksi ke basis data MySQL.
+$host = "localhost";
+$user = "root";
+$password = "";
+$database = "db_pwd_2611500030";
+
+// Membuat koneksi PHP dengan MySQL menggunakan MySQLi.
+mysqli_report(MYSQLI_REPORT_OFF);
+$koneksi = mysqli_connect($host, $user, $password, $database);
+
+// Memeriksa keberhasilan koneksi.
+if (!$koneksi) {
+    die("Koneksi ke basis data gagal.");
+}

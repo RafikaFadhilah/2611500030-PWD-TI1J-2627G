@@ -7,4 +7,5 @@
 5. Memeriksa kembali keempat paarmeter pada berkas PHP.
 6. Menambahkan fungsi mysqli_report() pada koneksi.php
 7. Menambahkan fungsi mysqli_connect() pada koneksi.php
-8.
+8. Melakukan pengujian pada file sementara, dan berhasil menampilkan koneksi ke basis daat berhasil.
+9. Melakukan pengujian terhadap perubahan nilai database.

@@ -7,12 +7,7 @@ require_once("fungsi.php"); #Penggunaan require_once() memastikan berkas tersebu
 require_once("koneksi.php");
 
 	
-echo "Hola <b>Halo</b> Merhaba";
-echo bersihkan("Wanita <b>Imut</b> dan Cantik");
-echo "<script>Bidadari('Merhaba');</script>";
-echo bersihkan("<script>Berkelas('Merhaba');</script>");
- /* echo "<style>
-* {
+
     font-weight: bolder;
 	color: white;
 }</style>"; */      

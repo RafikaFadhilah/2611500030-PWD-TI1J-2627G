@@ -17,3 +17,8 @@
 14. Memastikan kembali berkas SQL memuat struktur tabel tbl*kontak* nim dan data awal yang telah
     dimasukkan.
 15. Melakukan pengujian kembali hasil analisis dan struktur tabel,melakukan pemeriksaan basis data melalui phpMyAdmin, memastikan juga data awal yang tersimpan, serta memeriksa kelengkapan berkas ekspor SQL.
+16. Memasukkan data ke fasilitas insert
+17. Melakukan pengujian terhadap hubungan antara perintah insert dan atribut tabel
+18. Memastikan kembali data yang ditampilkan pada tab Browse sesuai dengan data
+19. Melakukan pengujian basis data db*pwd* nim telah dipilih dan pengaturan ekspor menggunakan metode Quick
+    serta format SQL.

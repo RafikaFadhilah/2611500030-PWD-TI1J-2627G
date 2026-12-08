@@ -9,3 +9,10 @@
 7. Menambahkan fungsi mysqli_connect() pada koneksi.php
 8. Melakukan pengujian pada file sementara, dan berhasil menampilkan koneksi ke basis daat berhasil.
 9. Melakukan pengujian terhadap perubahan nilai database.
+10. Melakukan pengintregasian pada kode PHP.
+11. Melakukan pengujian integrasi PHP dan MySQL.
+12. Mengekspore database dari MySQL ke pertemuan-11.
+13. Melakukan pengujian Menggunakan mysqli_query().
+14. Melakukan pemeriksaan dan pengujian keberhasilan kueri SELECT.
+15. Memastikan kode dapat mengambil seluruh baris hasil kueri dan menyimpannya ke dalam $dataKontak.
+16. memeriksa kembali hasil pengambilan data.

@@ -16,3 +16,4 @@
 14. Melakukan pemeriksaan dan pengujian keberhasilan kueri SELECT.
 15. Memastikan kode dapat mengambil seluruh baris hasil kueri dan menyimpannya ke dalam $dataKontak.
 16. memeriksa kembali hasil pengambilan data.
+17. Melakukan pengujian kembali pada pertemuan-11

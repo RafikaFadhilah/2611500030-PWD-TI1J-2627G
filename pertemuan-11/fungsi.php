@@ -1,10 +1,12 @@
+
 <?php
-function bersihkan($teks)
-{	
+
+function bersihkan(string $teks): string
+{
     return htmlspecialchars($teks, ENT_QUOTES, "UTF-8");
 }
 
-function tebal($teks)
+function tebal(string $teks): string
 {
     return "<strong>" . $teks . "</strong>";
 }

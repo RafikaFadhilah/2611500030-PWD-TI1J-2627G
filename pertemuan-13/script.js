@@ -14,8 +14,6 @@ if (navToggle && navMenu) {
 }
 
 // Validasi formulir Kontak.
-// Selector menggunakan atribut/class, bukan ID formulir tertentu,
-// sehingga formulir lain dapat ditambahkan dengan ID yang berbeda.
 const contactForms = document.querySelectorAll(
   'form[data-validation="contact"]',
 );
@@ -35,9 +33,11 @@ contactForms.forEach((contactForm) => {
     const tanggalInput = ambilInput("tanggal");
     const prodiInput = ambilInput("prodi");
     const pesanInput = ambilInput("pesan");
+
     const jenisPesan = contactForm.querySelector(
       'input[name="jenis_pesan"]:checked',
     );
+
     const topikDipilih = contactForm.querySelectorAll(
       'input[name="minat[]"]:checked',
     );
@@ -108,7 +108,6 @@ contactForms.forEach((contactForm) => {
     }
 
     // Mengirim formulir setelah seluruh validasi JavaScript berhasil.
-    // HTMLFormElement.submit() tidak memicu event submit kembali.
     contactForm.submit();
   });
 
